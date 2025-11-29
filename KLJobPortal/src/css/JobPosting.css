@@ -1,0 +1,200 @@
+
+  
+  /* Add Job Post Button */
+  .add-job-btn {
+    background-color: #003366; /* Dark Blue */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  .add-job-btn:hover {
+    background-color: #002244; /* Slightly Darker Blue */
+  }
+  
+  /* Popup Overlay - Ensure it stays fixed on top */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; /* High z-index to keep it above everything */
+}
+
+/* Popup Box - Keep it on top */
+.popup-box {
+  background: #f0f5ff; /* Light Blue */
+  padding: 20px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1001; /* Ensures popup is above overlay */
+}
+
+  /* Popup Header */
+  .popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #001f3f; /* Deep Blue */
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+  
+  /* Close Button */
+  .close-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Job Form */
+  .job-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  /* Labels */
+  .job-form label {
+    font-weight: bold;
+    color: #001f3f; /* Deep Blue */
+  }
+  
+  /* Input Fields */
+  .job-form input,
+  .job-form select,
+  .job-form textarea {
+    width: 95%;
+    padding: 9px;
+    border: 1px solid #003366;
+    border-radius: 5px;
+    background-color: #e6f0ff; /* Lightest Blue */
+    color: #001f3f;
+  }
+  
+  /* Save Button */
+  .save-btn {
+    background-color: #4b0082; /* Dark Purple */
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  .save-btn:hover {
+    background-color: #3a006e; /* Slightly Darker Purple */
+  }
+  
+  /* Main container */
+.job-posting-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Content section */
+.content {
+  flex: 1; /* Takes available space */
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* Job listing box */
+.result {
+  background: #f8fff8;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #003366; /* Highlighting */
+}
+
+/* Job Title */
+.result .div1 label {
+  font-size: 18px;
+  font-weight: bold;
+  color: #003366;
+}
+
+/* Job Salary */
+.result .div1 span {
+  background: #ff4d4d;
+  color: white;
+  padding: 2px 8px;
+  font-size: 14px;
+  border-radius: 3px;
+  margin-left: 10px;
+}
+
+.result .div2 {
+  font-size: 14px;
+  color: #555555b0;
+  margin-top: 5px;
+  font-weight: bold;
+  text-align: left
+}
+
+/* Job description */
+.result .div3 {
+  margin-top: 5px;
+  font-weight: bold;
+  color: black;
+}
+
+.result img {
+  width: 25px;
+  cursor: pointer;
+  position: absolute;
+  right: 32px;
+}
+
+.result img:first-of-type {
+  right: 65px;
+}
+
+/* Sticky footer */
+.footer {
+  position: sticky;
+  bottom: 0;
+  background: #003366; /* Dark Blue */
+  text-align: center;
+  padding: 10px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Add Job Button */
+.add-job-btn {
+  background-color: #008000; /* Green */
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.add-job-btn:hover {
+  background-color: #006400; /* Darker Green */
+}
